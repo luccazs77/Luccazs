@@ -11,8 +11,4 @@
 - 🌱 Aprendendo mais sobre backend  
 - 🎯 Foco em evoluir como dev fullstack  
 
-
-## 📊 Estatísticas
-
-
 ✨ Sempre buscando aprender e construir coisas novas!
